@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Menu Cà Phê</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f8f4ef;
+        display: flex;
+        justify-content: center;
+        padding: 50px;
+      }
+
+      .menu {
+        background: #fff;
+        padding: 20px 40px;
+        border-radius: 15px;
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        width: 380px;
+      }
+
+      .menu h1 {
+        text-align: center;
+        color: #8b4513;
+        margin-bottom: 25px;
+        font-size: 28px;
+        letter-spacing: 1px;
+      }
+
+      .menu-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 0;
+        border-bottom: 1px solid #ddd;
+        transition: background 0.3s, transform 0.2s, box-shadow 0.2s;
+      }
+
+      .menu-item:last-child {
+        border-bottom: none;
+      }
+
+      .menu-item:hover {
+        background: #ffe8c6;
+        transform: scale(1.03);
+        box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.1);
+        cursor: pointer;
+      }
+
+      .menu-item img {
+        width: 26px;
+        margin-right: 12px;
+      }
+
+      .item-name {
+        display: flex;
+        align-items: center;
+        font-size: 19px;
+        color: #333;
+      }
+
+      .item-price {
+        font-weight: bold;
+        color: #970000;
+        font-size: 19px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="menu">
+      <h1>Menu Cà Phê</h1>
+
+      <div class="menu-item">
+        <div class="item-name">
+          <img
+            src="https://img.icons8.com/?size=100&id=8Xqy1UxyOCWM&format=png&color=000000"
+            alt="coffee"
+          />
+          Đen đá
+        </div>
+        <div class="item-price">25k</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="item-name">
+          <img
+            src="https://img.icons8.com/?size=100&id=8Xqy1UxyOCWM&format=png&color=000000"
+            alt="coffee"
+          />
+          Bạc xỉu
+        </div>
+        <div class="item-price">30k</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="item-name">
+          <img
+            src="https://img.icons8.com/?size=100&id=8Xqy1UxyOCWM&format=png&color=000000"
+            alt="coffee"
+          />
+          Cappuccino
+        </div>
+        <div class="item-price">40k</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="item-name">
+          <img
+            src="https://img.icons8.com/?size=100&id=8Xqy1UxyOCWM&format=png&color=000000"
+            alt="coffee"
+          />
+          Latte
+        </div>
+        <div class="item-price">45k</div>
+      </div>
+    </div>
+  </body>
+</html>
